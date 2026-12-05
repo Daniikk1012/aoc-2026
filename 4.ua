@@ -31,5 +31,5 @@ $ ???
         )
       | 0)
     )
-  )
-) # Part₁ Sample₁ Part₂ Sample₂
+  ))
+⊓($Real₁|$Sample₁|$Real₂|$Sample₂)
